@@ -1,22 +1,13 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/BRPdRcAx)
-# Assignment Templates (Assignment title here)
+# Kubernetes-Based 3-Tier Web Application Deployment:
 
-This is a template repo which can be used by trainers to use as a template for assignment repos of interns. Assignment description.
+To check the steps visit [Answer.md](./Answer.md).
 
-## Deadline
+**_Technologies used: Kubernetes_**
 
+#### • Deployed a complete three-tier application on an on-premise kubeadm cluster with frontend UI, backend services and PostgreSQL StatefulSet with persistent storage.
 
+#### • Implemented MetalLB as bare-metal load balancer with IP pool configuration and L2 advertisement for external service exposure, alongside NGINX Ingress Controller for path-based routing.
 
-## How to submit assignment
+#### • Secured connections using SSL certificates and managed PostgreSQL credentials through Kubernetes secrets.
 
-Submit screenshots in the materials directory
-
-## This consists of two directories:
-
-1. materials - for uploading screenshots and docs of the given assignments
-2. code - when the assignments consists of code, need to upload in this directory.
-
-## NOTES:
-
-- Assignment should be submitted by the deadline set up by the trainers.
-- Trainers will grade your assignment via github classroom.
+#### • Used Helm for automated deployment of ingress resources and managed Kubernetes best practices.

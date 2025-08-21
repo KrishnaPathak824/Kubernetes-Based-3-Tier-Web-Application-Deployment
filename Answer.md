@@ -642,6 +642,16 @@ tls:
 
 ---
 
-This Kubernetes cluster implements a secure 3-tier web application with external access using NGINX Ingress Controller and MetalLB LoadBalancer.
+**_This Kubernetes cluster implements a secure 3-tier web application with external access using NGINX Ingress Controller and MetalLB LoadBalancer._**
 
 ![alt text](image-25.png)
+
+---
+
+### Using Helm:
+
+`winget install Helm.Helm`
+
+![alt text](image.png)
+
+![alt text](image-1.png)
